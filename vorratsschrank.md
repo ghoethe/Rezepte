@@ -14,7 +14,7 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 **Ganze & gemahlene Gewürze:** Muskatnuss, Kümmel, Kreuzkümmel, Koriander, Kardamom, Piment, Wacholderbeeren, Nelken, Zimt, Curry, Kurkuma
 
-**Mischungen:** Fleischgewürz, Grillgewürz, Texas BBQ Grill, Gyrosgewürz, Tzatziki-Gewürz, Kräuterbutter-Gewürz, Italienischer Kräutermix, Toskanische Bruschetta, Pommes-Salz, Bärlauchsalz, Spicebar Umami-Bums, Spicebar Avocado Topping, Spicebar Scharfe Keule, Ankerkraut Patatas Bravas
+**Mischungen:** Pizzagewürz, Fleischgewürz, Grillgewürz, Texas BBQ Grill, Gyrosgewürz, Tzatziki-Gewürz, Kräuterbutter-Gewürz, Italienischer Kräutermix, Toskanische Bruschetta, Pommes-Salz, Bärlauchsalz, Spicebar Umami-Bums, Spicebar Avocado Topping, Spicebar Scharfe Keule, Ankerkraut Patatas Bravas
 
 ## Öle, Essig & Saucen
 
