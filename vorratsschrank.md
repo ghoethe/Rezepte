@@ -50,7 +50,8 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Konserven & Gläser
 
--
+- Gehackte Tomaten, passierte Tomaten
+- Kidneybohnen, Kichererbsen
 
 ## Brühe, Pasten & Würzmittel
 
