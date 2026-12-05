@@ -18,7 +18,7 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Öle, Essig & Saucen
 
-- Olivenöl, Sesamöl
+- Olivenöl, Sesamöl, Kokosöl (Bio)
 - Lachsöl (echtes Fischöl – nicht vegetarisch, nicht zum Erhitzen)
 - Apfelessig
 - Sojasoße
