@@ -30,4 +30,5 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Standard-Portionen
 
-- (noch offen)
+- Standard: **3 Personen**
+- Vor jedem Rezept nachfragen, ob zusätzliche Portionen für den nächsten Tag eingeplant werden sollen (1 oder mehr) – nicht automatisch dazurechnen
