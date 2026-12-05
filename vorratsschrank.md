@@ -21,6 +21,7 @@ _Zuletzt aktualisiert: 2026-12-05_
 - Olivenöl, Sesamöl
 - Lachsöl (echtes Fischöl – nicht vegetarisch, nicht zum Erhitzen)
 - Apfelessig
+- Sojasoße
 
 ## Mehl, Zucker & Backzutaten
 
@@ -54,6 +55,7 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 - Gehackte Tomaten, passierte Tomaten
 - Kidneybohnen, Kichererbsen
+- Rotes Pesto
 
 ## Brühe, Pasten & Würzmittel
 
