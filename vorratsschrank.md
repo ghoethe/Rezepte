@@ -18,7 +18,8 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Öle, Essig & Saucen
 
-- Olivenöl, Sesamöl, Lachsöl
+- Olivenöl, Sesamöl
+- Lachsöl (echtes Fischöl – nicht vegetarisch, nicht zum Erhitzen)
 - Apfelessig
 
 ## Mehl, Zucker & Backzutaten
@@ -29,6 +30,7 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Reis, Getreide & Pseudogetreide
 
+- Nudeln
 - Basmatireis, Couscous, Quinoa, Amaranth
 - Sonnenweizen, Dinkelkorn, Grünkern
 
@@ -56,6 +58,7 @@ _Zuletzt aktualisiert: 2026-12-05_
 ## Brühe, Pasten & Würzmittel
 
 - Tomatenmark
+- Gemüsebrühe-Paste (selbstgemacht im TM6)
 
 ## Kühlschrank-Basics (meist vorrätig)
 
