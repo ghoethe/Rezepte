@@ -18,15 +18,35 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Öle, Essig & Saucen
 
--
+- Olivenöl, Sesamöl, Lachsöl
+- Apfelessig
 
 ## Mehl, Zucker & Backzutaten
 
 - Rohrzucker
+- Grieß, Sojamehl, Buchweizenmehl
+- Natron
 
-## Nudeln, Reis & Getreide
+## Reis, Getreide & Pseudogetreide
 
--
+- Basmatireis, Couscous, Quinoa, Amaranth
+- Sonnenweizen, Dinkelkorn, Grünkern
+
+## Flocken
+
+- Haferflocken, Dinkelflocken, Buchweizenflocken
+
+## Hülsenfrüchte
+
+- Rote Linsen
+
+## Saaten
+
+- Leinsamen, Chiasamen, Sesam, Hanfsamen, Flohsamenschalen
+
+## Pflanzendrinks
+
+- Hafermilch, Mandeldrink
 
 ## Konserven & Gläser
 
@@ -34,7 +54,7 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Brühe, Pasten & Würzmittel
 
--
+- Tomatenmark
 
 ## Kühlschrank-Basics (meist vorrätig)
 
