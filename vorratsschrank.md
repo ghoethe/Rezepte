@@ -6,8 +6,15 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Gewürze & Kräuter (getrocknet)
 
-- Salz
-- Pfeffer
+**Basis:** Salz, Pfeffer, Knoblauch (getrocknet/Granulat)
+
+**Kräuter:** Oregano, Petersilie, Rosmarin, Basilikum, Majoran, Thymian, Schnittlauch, Dillspitzen, Kerbel, Liebstöckel
+
+**Paprika & Scharfes:** Paprika edelsüß, Paprika rosenscharf, Cayenne-Pfeffer, Chilipulver, Chilifäden
+
+**Ganze & gemahlene Gewürze:** Muskatnuss, Kümmel, Kreuzkümmel, Koriander, Kardamom, Piment, Wacholderbeeren, Nelken, Zimt, Curry, Kurkuma
+
+**Mischungen:** Fleischgewürz, Grillgewürz, Texas BBQ Grill, Gyrosgewürz, Tzatziki-Gewürz, Kräuterbutter-Gewürz, Italienischer Kräutermix, Toskanische Bruschetta, Pommes-Salz, Bärlauchsalz, Spicebar Umami-Bums, Spicebar Avocado Topping, Spicebar Scharfe Keule, Ankerkraut Patatas Bravas
 
 ## Öle, Essig & Saucen
 
@@ -15,7 +22,7 @@ _Zuletzt aktualisiert: 2026-12-05_
 
 ## Mehl, Zucker & Backzutaten
 
--
+- Rohrzucker
 
 ## Nudeln, Reis & Getreide
 
