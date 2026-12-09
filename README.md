@@ -17,10 +17,9 @@ Kleine Sammlung
 
 ### Hauptgerichte & Pfanne
 - [Eierplinze](eierplinze.md)
-- [Lángos vegan](langos-vegan.md)
 
 ### Salate
-- [Gurkensalat](gurkensalat.md)
+- [Rabauke-Opa-Gurkensalat](gurkensalat.md)
 - [Nudelsalat mit Thunfisch](nudelsalat-thunfisch.md)
 - [Nudelsalat mit getrockneten Tomaten](nudelsalat-tomate.md)
 - [Reissalat mit Mango und karamellisierten Cashews](reissalat.md)

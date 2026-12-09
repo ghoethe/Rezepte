@@ -1,6 +1,6 @@
-# Gurkensalat ⚠️ *(Name auf dem Zettel unsicher)*
+# Rabauke-Opa-Gurkensalat
 
-> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel, ⚠️ markiert unsichere Lesarten oder fehlende Mengen. Nährwerte sind grobe Schätzungen.
+> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel. Nährwerte sind grobe Schätzungen.
 
 ## Kurz-Info
 
@@ -37,8 +37,3 @@ Auf dem Zettel stehen nur die Einheiten, die Zahlen sind *(ergänzt)*. Salz und 
 
 - Am besten frisch; im Kühlschrank 1 Tag haltbar (die Gurke zieht Wasser).
 - Nicht zum Einfrieren geeignet.
-
-## Offene Punkte
-
-- Wie heißt der Salat genau? Auf dem Zettel steht etwas wie „Rehbraune Oma Gurkensalat“.
-- Mengen: 1 TL Salz und 1 TL Zucker, 2 EL Essig und 1 EL Öl pro Gurke so richtig?

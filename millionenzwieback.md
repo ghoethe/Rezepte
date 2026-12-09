@@ -1,11 +1,11 @@
 # Millionenzwieback
 
-> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel, ⚠️ markiert unsichere Lesarten oder fehlende Mengen. Nährwerte sind grobe Schätzungen.
+> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel. Nährwerte sind grobe Schätzungen.
 
 ## Kurz-Info
 
 - **Zeit:** ca. 25 Min. Vorbereitung + 40 Min. Backen
-- **Menge:** 1 Backblech, ca. 60 Streifen ⚠️ *(Stückzahl geschätzt)*
+- **Menge:** 1 Backblech, ca. 60 Streifen *(Stückzahl geschätzt)*
 - **Gerät:** Thermomix TM6 (Hacken), Backofen
 - **Pro Streifen (ca.):** 160 kcal · 3 g Protein · 19 g KH · 8 g Fett
 
@@ -17,14 +17,14 @@
 - 250 g Zucker
 - 2 Pck. Vanillezucker
 - 1 Pck. Zitronat/Orangeat (ca. 100 g)
-- 3 Blockschokoladen ⚠️ *(Tafeln à 200 g?)*
+- 600 g Blockschokolade (3 Tafeln à 200 g)
 
 **Nüsse**
 - 500 g Nüsse gemischt (Cashew, Haselnüsse, Mandeln)
 
 **Kühlregal**
 - 4 Eier
-- 1 Ei zum Bestreichen ⚠️ *(eins der 4 Eier oder zusätzlich?)*
+- 1 Ei extra zum Bestreichen
 
 ## Zubereitung
 
@@ -38,8 +38,3 @@
 
 - In einer Blechdose 4–6 Wochen haltbar *(ergänzt)*.
 - Einfrieren möglich, aber nicht nötig.
-
-## Offene Punkte
-
-- Wie groß sind die 3 Blockschokoladen (je 200 g?)?
-- Ist das Ei zum Bestreichen eins der 4 Eier oder ein fünftes?

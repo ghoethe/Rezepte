@@ -1,11 +1,11 @@
 # Nudelsalat mit getrockneten Tomaten
 
-> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel, ⚠️ markiert unsichere Lesarten oder fehlende Mengen. Nährwerte sind grobe Schätzungen.
+> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel. Nährwerte sind grobe Schätzungen.
 
 ## Kurz-Info
 
 - **Zeit:** ca. 25 Min.
-- **Portionen:** ca. 6 ⚠️ *(Nudelmenge fehlt, 500 g angenommen)*
+- **Portionen:** ca. 6 (Nährwerte bei 500 g Nudeln, 50 g Parmesan, 125 g Mozzarella, 50 g Pinienkernen)
 - **Gerät:** Herd (Pfanne für Pinienkerne), optional TM6 für das Dressing
 - **Pro Portion (ca.):** 795 kcal · 21 g Protein · 74 g KH · 49 g Fett
 - Vegetarisch, wenn ein vegetarischer Hartkäse statt Parmesan genommen wird (echter Parmesan enthält tierisches Lab). *(ergänzt)*
@@ -13,17 +13,17 @@
 ## Zutaten
 
 **Obst & Gemüse**
-- Rucola ⚠️ *(Menge ergänzt: 100 g)*
+- Rucola nach Belieben
 - 1 Knoblauchzehe
 
 **Kühlregal**
-- Parmesan ⚠️ *(Menge ergänzt: 50 g)*
-- Mozzarella ⚠️ *(Menge ergänzt: 125 g)*
+- Parmesan nach Belieben
+- Mozzarella nach Belieben
 
 **Vorrat**
-- 500 g Nudeln ⚠️ *(Menge ergänzt)*
+- Nudeln nach Belieben
 - 300 g getrocknete Tomaten
-- Pinienkerne ⚠️ *(Menge ergänzt: 50 g)*
+- Pinienkerne nach Belieben
 - 150 ml Olivenöl
 - 6 EL Balsamico
 - 2 TL Senf
@@ -47,8 +47,3 @@
 
 - Ohne Rucola 2–3 Tage im Kühlschrank haltbar; Rucola und Pinienkerne frisch dazugeben.
 - Nicht zum Einfrieren geeignet.
-
-## Offene Punkte
-
-- Mengen für Nudeln, Parmesan, Mozzarella, Rucola und Pinienkerne.
-- Sind die 300 g getrocknete Tomaten richtig gelesen?

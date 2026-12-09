@@ -1,6 +1,6 @@
 # Hot-Dog-Soße
 
-> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel, ⚠️ markiert unsichere Lesarten oder fehlende Mengen. Nährwerte sind grobe Schätzungen.
+> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel. Nährwerte sind grobe Schätzungen.
 
 ## Kurz-Info
 
