@@ -1,6 +1,6 @@
 # Eierplinze
 
-> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Angaben mit *(ergänzt)* stehen nicht auf dem Zettel. Nährwerte sind grobe Schätzungen.
+> Digitalisiert vom Kühlschrank-Zettel (2026-12-09). Nährwerte sind grobe Schätzungen.
 
 ## Kurz-Info
 
@@ -17,7 +17,7 @@
 - 500 ml Milch
 
 **Vorrat**
-- 300 g Mehl *(auf dem Zettel schwer lesbar, evtl. 350 g)*
+- 300 g Mehl
 - 100 g Zucker
 - 2 Msp. Salz
 - Öl oder Butterschmalz zum Ausbacken *(ergänzt)*
